@@ -1,0 +1,7 @@
+[package]
+name = "immunocybchain"
+version = "0.1.0"
+edition = "2024"
+description = "Bounded replay protection for authenticated cybOS messages"
+repository = "https://github.com/c1cad4/immunocybchain"
+publish = false
